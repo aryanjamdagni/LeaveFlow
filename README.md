@@ -1,4 +1,4 @@
-# LeaveFlow — Vanilla Stack (HTML/CSS/JS + Node.js + MySQL)
+# LeaveFlow — TECH Stack (HTML/CSS/JS + Node.js + MySQL)
 
 ## Prerequisites
 - Node.js 18+
